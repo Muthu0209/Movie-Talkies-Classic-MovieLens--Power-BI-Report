@@ -136,17 +136,13 @@ Power Query cleaning · Data modelling (star schema) · DAX measures and calcula
 ## 🖼️ Dashboard Preview
 
 ### Page 1 – Movies & Ratings Overview (Q1–Q4)
-![Page 1 – Movies & Ratings Overview](docs/screenshots/page-1-movies-ratings-overview.png)
 
 ### Page 2 – User Demographics (Q5–Q6)
-![Page 2 – User Demographics](docs/screenshots/page-2-user-demographics.png)
 
 ### Page 3 – Top Rated & Age Insights (Q7–Q8)
 Top Rated Movies view:
-![Page 3 – Top Rated Movies](docs/screenshots/page-3-top-rated-movies.png)
-
 Top Rated Genres view (toggled with bookmark buttons):
-![Page 3 – Top Rated Genres](docs/screenshots/page-3-top-rated-genres.png)
+
 
 ## 👤 Author
 
